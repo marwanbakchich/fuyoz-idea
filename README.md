@@ -1,0 +1,1 @@
+# fuyoz-idea
